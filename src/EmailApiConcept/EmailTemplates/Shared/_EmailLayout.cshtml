@@ -1,0 +1,40 @@
+@using Microsoft.AspNetCore.Mvc.Razor
+@inherits RazorPage<dynamic>
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <style>
+        body {
+            font-family: Arial;
+            background: #f6f6f6;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    @await Html.PartialAsync("/EmailTemplates/Shared/_Header.cshtml")
+
+    <div class="container">
+        @RenderBody()
+    </div>
+
+    @await Html.PartialAsync("/EmailTemplates/Shared/_Footer.cshtml")
+
+</body>
+
+</html>

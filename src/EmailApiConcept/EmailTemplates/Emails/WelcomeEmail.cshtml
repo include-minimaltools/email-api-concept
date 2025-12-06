@@ -1,0 +1,15 @@
+@model Application.Home.Commands.SendWelcomeEmailCommand
+@{
+  Layout = "/EmailTemplates/Shared/_EmailLayout.cshtml";
+}
+
+<h2>¡Bienvenido, @Model.Name!</h2>
+
+<p>Tu cuenta fue creada el <strong>@Model.RegisteredAt:dd/MM/yyyy</strong>.</p>
+
+<p>Puedes iniciar sesión aquí:</p>
+
+<a href="@Model.LoginUrl"
+  style="background:#4A89F3;color:white;padding:12px 18px;text-decoration:none;border-radius:5px;">
+  Ingresar ahora
+</a>
